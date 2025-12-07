@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tejas Lolge | Web Developer</title>
+    <style>
+        /* --- STYLES --- */
+        :root {
+            --primary: #00d2d3; /* Cyan color for Tejas */
+            --dark: #222f3e;
+            --light: #c8d6e5;
+            --card-bg: #2f3640;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--dark);
+            color: var(--light);
+        }
+
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 5%;
+            align-items: center;
+            background-color: rgba(0,0,0,0.2);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: white;
+        }
+
+        .hero span {
+            color: var(--primary);
+            font-size: 3rem;
+            display: block;
+            margin-top: 5px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            opacity: 0.8;
+            margin-top: 10px;
+        }
+
+        /* Projects Section */
+        .projects-section {
+            padding: 50px 5%;
+            background-color: #1e272e;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2rem;
+            color: var(--primary);
+            text-transform: uppercase;
+        }
+
+        .project-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .project-card {
+            background-color: var(--card-bg);
+            border-radius: 15px;
+            overflow: hidden;
+            width: 100%;
+            max-width: 350px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+            border: 1px solid #444;
+        }
+
+        .card-img {
+            width: 100%;
+            height: 200px;
+            background-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+
+        .card-content {
+            padding: 20px;
+            text-align: left;
+        }
+
+        .card-title {
+            font-size: 1.5rem;
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            display: block;
+            width: 100%;
+            text-align: center;
+            margin-top: 15px;
+            padding: 12px;
+            background-color: var(--primary);
+            color: var(--dark);
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #111;
+            font-size: 0.9rem;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Tejas Lolge</div>
+    </nav>
+
+    <header class="hero">
+        <h1>Hello, I am</h1>
+        <span>Tejas Lolge</span>
+        <p>Passionate Web Developer & Designer</p>
+    </header>
+
+    <section class="projects-section">
+        <h2 class="section-title">My Projects</h2>
+        
+        <div class="project-grid">
+            
+            <div class="project-card">
+                <div class="card-img"></div>
+                <div class="card-content">
+                    <h3 class="card-title">Lazeez Restaurant</h3>
+                    <p>A modern restaurant website created by me. It features a menu, about us, and contact section.</p>
+                    
+                    <a href="restaurant.html" class="btn">View Project</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Designed with ❤️ by Tejas Lolge</p>
+    </footer>
+
+</body>
+</html>
